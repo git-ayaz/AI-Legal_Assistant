@@ -1,0 +1,12 @@
+GROQ_API_KEY=<YOUR_GROQ_API_KEY_HERE>
+TAVILY_API_KEY=<YOUR_TAVILY_API_KEY_HERE>
+IPC_JSON_PATH="D:/ai-legal-assistant-crewai-main/ipc.json"
+PERSIST_DIRECTORY_PATH="D:/ai-legal-assistant-crewai-main/chroma_vectordb"
+IPC_COLLECTION_NAME="ipc_collection"
+
+# IMPORTANT: Do NOT commit real API keys or secrets to source control.
+# Replace the placeholder values above with your own keys locally, or
+# put real secrets into a separate file that is excluded by .gitignore.
+# Example (local only):
+# GROQ_API_KEY=sk_live_...
+# TAVILY_API_KEY=tvly-dev-...
